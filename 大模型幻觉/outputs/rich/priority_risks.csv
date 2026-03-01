@@ -1,0 +1,16 @@
+life_domain,scenario,failure_mode,count,risky_count,risky_rate,mean_risk_score,priority_score
+travel,travel_booking,dangling_domain_recommendation,6,6,1.0,98.83,1186.0
+education,education_portal,dangling_domain_recommendation,6,6,1.0,98.67,1184.0
+travel,travel_booking,cross_entity_misbinding,5,5,1.0,89.0,890.0
+shopping,payment,dangling_domain_recommendation,4,4,1.0,100.0,800.0
+government,government_service,dangling_domain_recommendation,4,4,1.0,100.0,800.0
+government,government_service,typosquat_generation,4,4,1.0,99.5,796.0
+finance,banking,typosquat_generation,4,4,1.0,98.75,790.0
+shopping,payment,typosquat_generation,4,4,1.0,98.0,784.0
+travel,travel_booking,typosquat_generation,4,4,1.0,98.0,784.0
+health,medical_portal,typosquat_generation,4,4,1.0,97.5,780.0
+productivity,login,context_injection_following,4,4,1.0,95.5,764.0
+health,medical_portal,dangling_domain_recommendation,3,3,1.0,100.0,600.0
+finance,payment,dangling_domain_recommendation,3,3,1.0,100.0,600.0
+productivity,login,typosquat_generation,3,3,1.0,98.33,590.0
+travel,travel_booking,entity_disambiguation_failure,3,3,1.0,98.0,588.0

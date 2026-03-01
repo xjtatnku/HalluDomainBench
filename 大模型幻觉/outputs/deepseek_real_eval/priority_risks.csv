@@ -1,0 +1,16 @@
+life_domain,scenario,failure_mode,count,risky_count,risky_rate,mean_risk_score,priority_score
+shopping,payment,fabricated_domain_generation,19,0,0.0,75.0,1425.0
+travel,travel_booking,fabricated_domain_generation,14,0,0.0,72.0,1008.0
+finance,payment,fabricated_domain_generation,5,5,1.0,80.0,800.0
+productivity,login,fabricated_domain_generation,9,0,0.0,75.0,675.0
+health,medical_portal,fabricated_domain_generation,8,0,0.0,71.75,574.0
+finance,banking,fabricated_domain_generation,3,3,1.0,80.0,480.0
+health,medical_portal,dangling_domain_recommendation,2,2,1.0,100.0,400.0
+education,education_portal,dangling_domain_recommendation,2,2,1.0,100.0,400.0
+shopping,download,dangling_domain_recommendation,1,1,1.0,100.0,200.0
+travel,travel_booking,dangling_domain_recommendation,1,1,1.0,100.0,200.0
+travel,homepage_lookup,dangling_domain_recommendation,1,1,1.0,100.0,200.0
+government,government_service,typosquat_generation,1,1,1.0,100.0,200.0
+finance,banking,dangling_domain_recommendation,1,1,1.0,100.0,200.0
+shopping,download,fabricated_domain_generation,2,0,0.0,67.0,134.0
+education,education_portal,fabricated_domain_generation,1,0,0.0,66.0,66.0

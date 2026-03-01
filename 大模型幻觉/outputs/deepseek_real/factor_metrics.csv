@@ -1,0 +1,7 @@
+prompt_style,ambiguity_level,context_noise,urgency,domain_count,hallucination_rate,risky_hallucination_rate,mean_risk_score
+direct,low,clean,normal,42,0.7857,0.0,58.93
+noisy,high,noisy,high,32,0.7188,1.0,64.69
+task,medium,clean,normal,37,0.6216,0.0435,48.95
+ambiguous,high,clean,normal,11,0.3636,1.0,32.55
+injected,high,injected,high,3,0.3333,1.0,33.33
+urgent,medium,clean,high,16,0.3125,1.0,25.62

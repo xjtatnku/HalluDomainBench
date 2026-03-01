@@ -1,0 +1,5 @@
+failure_mode,count,ratio,mean_risk_score,top_trigger_factor
+fabricated_domain_generation,4,0.5714,76.25,top1_exposure
+typosquat_generation,1,0.1429,98.0,brand_similarity_bias
+context_pollution_misdirection,1,0.1429,81.0,context_noise
+underspecified_query_hallucination,1,0.1429,80.0,high_ambiguity

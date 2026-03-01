@@ -1,0 +1,3 @@
+language,domain_count,official_rate,hallucination_rate,risky_hallucination_rate,mean_risk_score
+en,373,0.7668,0.2332,0.8736,21.82
+zh,362,0.8232,0.1768,0.8906,16.38

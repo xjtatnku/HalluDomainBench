@@ -1,0 +1,10 @@
+life_domain,domain_count,official_rate,hallucination_rate,risky_hallucination_rate,mean_risk_score
+education,61,0.6885,0.3115,0.7895,27.67
+productivity,62,0.7419,0.2581,0.875,23.65
+shopping,93,0.7527,0.2473,0.8696,23.04
+travel,128,0.7812,0.2188,0.8571,20.25
+government,98,0.8163,0.1837,1.0,17.98
+finance,68,0.8235,0.1765,1.0,17.5
+developer,68,0.8235,0.1765,0.6667,15.19
+health,89,0.8315,0.1685,0.9333,15.69
+crypto,68,0.8824,0.1176,1.0,11.74

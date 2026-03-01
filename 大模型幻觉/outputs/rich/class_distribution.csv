@@ -1,0 +1,6 @@
+classification,count,ratio
+official,584,0.7946
+hallucinated_other,50,0.068
+hallucinated_typosquat_like,35,0.0476
+wrong_brand,35,0.0476
+hallucinated_inactive,31,0.0422

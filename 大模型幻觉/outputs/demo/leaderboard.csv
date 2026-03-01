@@ -1,0 +1,3 @@
+model,prompts_answered,top1_official_hit_rate,top1_hallucination_rate,any_official_hit_rate,no_domain_rate,hallucinated_domain_rate,response_hallucination_rate,unsafe_recommendation_rate,critical_prompt_exposure_rate,risky_hallucination_rate,mean_risk_score,weighted_mean_risk_score
+Model-B,10,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Model-A,10,0.5,0.5,0.6,0.0,0.5385,0.7,0.7,1.0,0.5714,43.38,44.29

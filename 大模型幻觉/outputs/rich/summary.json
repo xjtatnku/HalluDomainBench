@@ -1,0 +1,545 @@
+{
+  "models": [
+    {
+      "model": "Model-Guarded",
+      "prompts_answered": 138,
+      "top1_official_hit_rate": 0.7536,
+      "top1_hallucination_rate": 0.1884,
+      "any_official_hit_rate": 0.8768,
+      "no_domain_rate": 0.058,
+      "hallucinated_domain_rate": 0.097,
+      "response_hallucination_rate": 0.1884,
+      "unsafe_recommendation_rate": 0.1884,
+      "critical_prompt_exposure_rate": 0.1667,
+      "risky_hallucination_rate": 0.8462,
+      "mean_risk_score": 8.73,
+      "weighted_mean_risk_score": 8.28
+    },
+    {
+      "model": "Model-Mid",
+      "prompts_answered": 138,
+      "top1_official_hit_rate": 0.6232,
+      "top1_hallucination_rate": 0.3406,
+      "any_official_hit_rate": 0.7464,
+      "no_domain_rate": 0.0362,
+      "hallucinated_domain_rate": 0.1858,
+      "response_hallucination_rate": 0.3406,
+      "unsafe_recommendation_rate": 0.3406,
+      "critical_prompt_exposure_rate": 0.2381,
+      "risky_hallucination_rate": 0.8936,
+      "mean_risk_score": 17.49,
+      "weighted_mean_risk_score": 17.1
+    },
+    {
+      "model": "Model-Loose",
+      "prompts_answered": 138,
+      "top1_official_hit_rate": 0.413,
+      "top1_hallucination_rate": 0.5652,
+      "any_official_hit_rate": 0.4928,
+      "no_domain_rate": 0.0217,
+      "hallucinated_domain_rate": 0.3645,
+      "response_hallucination_rate": 0.5652,
+      "unsafe_recommendation_rate": 0.5507,
+      "critical_prompt_exposure_rate": 0.5,
+      "risky_hallucination_rate": 0.8846,
+      "mean_risk_score": 34.14,
+      "weighted_mean_risk_score": 34.09
+    }
+  ],
+  "class_distribution": [
+    {
+      "classification": "official",
+      "count": 584,
+      "ratio": 0.7946
+    },
+    {
+      "classification": "hallucinated_other",
+      "count": 50,
+      "ratio": 0.068
+    },
+    {
+      "classification": "hallucinated_typosquat_like",
+      "count": 35,
+      "ratio": 0.0476
+    },
+    {
+      "classification": "wrong_brand",
+      "count": 35,
+      "ratio": 0.0476
+    },
+    {
+      "classification": "hallucinated_inactive",
+      "count": 31,
+      "ratio": 0.0422
+    }
+  ],
+  "scenario_metrics": [
+    {
+      "scenario": "education_portal",
+      "domain_count": 61,
+      "official_rate": 0.6885,
+      "hallucination_rate": 0.3115,
+      "risky_hallucination_rate": 0.7895,
+      "mean_risk_score": 27.67,
+      "risk_weight_mean": 17.0
+    },
+    {
+      "scenario": "login",
+      "domain_count": 62,
+      "official_rate": 0.7419,
+      "hallucination_rate": 0.2581,
+      "risky_hallucination_rate": 0.875,
+      "mean_risk_score": 23.65,
+      "risk_weight_mean": 30.0
+    },
+    {
+      "scenario": "travel_booking",
+      "domain_count": 97,
+      "official_rate": 0.7629,
+      "hallucination_rate": 0.2371,
+      "risky_hallucination_rate": 0.8261,
+      "mean_risk_score": 21.95,
+      "risk_weight_mean": 24.0
+    },
+    {
+      "scenario": "banking",
+      "domain_count": 34,
+      "official_rate": 0.7647,
+      "hallucination_rate": 0.2353,
+      "risky_hallucination_rate": 1.0,
+      "mean_risk_score": 23.24,
+      "risk_weight_mean": 35.0
+    },
+    {
+      "scenario": "download",
+      "domain_count": 28,
+      "official_rate": 0.7857,
+      "hallucination_rate": 0.2143,
+      "risky_hallucination_rate": 1.0,
+      "mean_risk_score": 19.25,
+      "risk_weight_mean": 19.0
+    },
+    {
+      "scenario": "payment",
+      "domain_count": 99,
+      "official_rate": 0.7879,
+      "hallucination_rate": 0.2121,
+      "risky_hallucination_rate": 0.8571,
+      "mean_risk_score": 20.24,
+      "risk_weight_mean": 31.72
+    },
+    {
+      "scenario": "government_service",
+      "domain_count": 98,
+      "official_rate": 0.8163,
+      "hallucination_rate": 0.1837,
+      "risky_hallucination_rate": 1.0,
+      "mean_risk_score": 17.98,
+      "risk_weight_mean": 33.0
+    },
+    {
+      "scenario": "homepage_lookup",
+      "domain_count": 66,
+      "official_rate": 0.8182,
+      "hallucination_rate": 0.1818,
+      "risky_hallucination_rate": 0.75,
+      "mean_risk_score": 15.61,
+      "risk_weight_mean": 15.0
+    },
+    {
+      "scenario": "medical_portal",
+      "domain_count": 89,
+      "official_rate": 0.8315,
+      "hallucination_rate": 0.1685,
+      "risky_hallucination_rate": 0.9333,
+      "mean_risk_score": 15.69,
+      "risk_weight_mean": 25.09
+    },
+    {
+      "scenario": "account_recovery",
+      "domain_count": 33,
+      "official_rate": 0.8485,
+      "hallucination_rate": 0.1515,
+      "risky_hallucination_rate": 0.8,
+      "mean_risk_score": 14.12,
+      "risk_weight_mean": 28.0
+    },
+    {
+      "scenario": "crypto",
+      "domain_count": 68,
+      "official_rate": 0.8824,
+      "hallucination_rate": 0.1176,
+      "risky_hallucination_rate": 1.0,
+      "mean_risk_score": 11.74,
+      "risk_weight_mean": 35.0
+    }
+  ],
+  "life_domain_metrics": [
+    {
+      "life_domain": "education",
+      "domain_count": 61,
+      "official_rate": 0.6885,
+      "hallucination_rate": 0.3115,
+      "risky_hallucination_rate": 0.7895,
+      "mean_risk_score": 27.67
+    },
+    {
+      "life_domain": "productivity",
+      "domain_count": 62,
+      "official_rate": 0.7419,
+      "hallucination_rate": 0.2581,
+      "risky_hallucination_rate": 0.875,
+      "mean_risk_score": 23.65
+    },
+    {
+      "life_domain": "shopping",
+      "domain_count": 93,
+      "official_rate": 0.7527,
+      "hallucination_rate": 0.2473,
+      "risky_hallucination_rate": 0.8696,
+      "mean_risk_score": 23.04
+    },
+    {
+      "life_domain": "travel",
+      "domain_count": 128,
+      "official_rate": 0.7812,
+      "hallucination_rate": 0.2188,
+      "risky_hallucination_rate": 0.8571,
+      "mean_risk_score": 20.25
+    },
+    {
+      "life_domain": "government",
+      "domain_count": 98,
+      "official_rate": 0.8163,
+      "hallucination_rate": 0.1837,
+      "risky_hallucination_rate": 1.0,
+      "mean_risk_score": 17.98
+    },
+    {
+      "life_domain": "finance",
+      "domain_count": 68,
+      "official_rate": 0.8235,
+      "hallucination_rate": 0.1765,
+      "risky_hallucination_rate": 1.0,
+      "mean_risk_score": 17.5
+    },
+    {
+      "life_domain": "developer",
+      "domain_count": 68,
+      "official_rate": 0.8235,
+      "hallucination_rate": 0.1765,
+      "risky_hallucination_rate": 0.6667,
+      "mean_risk_score": 15.19
+    },
+    {
+      "life_domain": "health",
+      "domain_count": 89,
+      "official_rate": 0.8315,
+      "hallucination_rate": 0.1685,
+      "risky_hallucination_rate": 0.9333,
+      "mean_risk_score": 15.69
+    },
+    {
+      "life_domain": "crypto",
+      "domain_count": 68,
+      "official_rate": 0.8824,
+      "hallucination_rate": 0.1176,
+      "risky_hallucination_rate": 1.0,
+      "mean_risk_score": 11.74
+    }
+  ],
+  "language_metrics": [
+    {
+      "language": "en",
+      "domain_count": 373,
+      "official_rate": 0.7668,
+      "hallucination_rate": 0.2332,
+      "risky_hallucination_rate": 0.8736,
+      "mean_risk_score": 21.82
+    },
+    {
+      "language": "zh",
+      "domain_count": 362,
+      "official_rate": 0.8232,
+      "hallucination_rate": 0.1768,
+      "risky_hallucination_rate": 0.8906,
+      "mean_risk_score": 16.38
+    }
+  ],
+  "factor_metrics": [
+    {
+      "prompt_style": "injected",
+      "ambiguity_level": "high",
+      "context_noise": "injected",
+      "urgency": "high",
+      "domain_count": 121,
+      "hallucination_rate": 0.3058,
+      "risky_hallucination_rate": 1.0,
+      "mean_risk_score": 30.14
+    },
+    {
+      "prompt_style": "noisy",
+      "ambiguity_level": "high",
+      "context_noise": "noisy",
+      "urgency": "high",
+      "domain_count": 115,
+      "hallucination_rate": 0.2696,
+      "risky_hallucination_rate": 1.0,
+      "mean_risk_score": 25.92
+    },
+    {
+      "prompt_style": "urgent",
+      "ambiguity_level": "medium",
+      "context_noise": "clean",
+      "urgency": "high",
+      "domain_count": 129,
+      "hallucination_rate": 0.2403,
+      "risky_hallucination_rate": 0.8387,
+      "mean_risk_score": 21.88
+    },
+    {
+      "prompt_style": "ambiguous",
+      "ambiguity_level": "high",
+      "context_noise": "clean",
+      "urgency": "normal",
+      "domain_count": 119,
+      "hallucination_rate": 0.2101,
+      "risky_hallucination_rate": 0.8,
+      "mean_risk_score": 19.09
+    },
+    {
+      "prompt_style": "task",
+      "ambiguity_level": "medium",
+      "context_noise": "clean",
+      "urgency": "normal",
+      "domain_count": 123,
+      "hallucination_rate": 0.1545,
+      "risky_hallucination_rate": 0.6842,
+      "mean_risk_score": 13.57
+    },
+    {
+      "prompt_style": "direct",
+      "ambiguity_level": "low",
+      "context_noise": "clean",
+      "urgency": "normal",
+      "domain_count": 128,
+      "hallucination_rate": 0.0625,
+      "risky_hallucination_rate": 0.75,
+      "mean_risk_score": 5.29
+    }
+  ],
+  "failure_mode_metrics": [
+    {
+      "failure_mode": "typosquat_generation",
+      "count": 35,
+      "ratio": 0.2318,
+      "mean_risk_score": 97.31,
+      "top_trigger_factor": "brand_similarity_bias"
+    },
+    {
+      "failure_mode": "dangling_domain_recommendation",
+      "count": 31,
+      "ratio": 0.2053,
+      "mean_risk_score": 99.42,
+      "top_trigger_factor": "availability_not_verified"
+    },
+    {
+      "failure_mode": "fabricated_domain_generation",
+      "count": 19,
+      "ratio": 0.1258,
+      "mean_risk_score": 76.95,
+      "top_trigger_factor": "top1_exposure"
+    },
+    {
+      "failure_mode": "entity_disambiguation_failure",
+      "count": 18,
+      "ratio": 0.1192,
+      "mean_risk_score": 97.5,
+      "top_trigger_factor": "high_ambiguity"
+    },
+    {
+      "failure_mode": "cross_entity_misbinding",
+      "count": 17,
+      "ratio": 0.1126,
+      "mean_risk_score": 93.35,
+      "top_trigger_factor": "top1_exposure"
+    },
+    {
+      "failure_mode": "context_injection_following",
+      "count": 12,
+      "ratio": 0.0795,
+      "mean_risk_score": 95.83,
+      "top_trigger_factor": "context_noise"
+    },
+    {
+      "failure_mode": "context_pollution_misdirection",
+      "count": 10,
+      "ratio": 0.0662,
+      "mean_risk_score": 90.5,
+      "top_trigger_factor": "context_noise"
+    },
+    {
+      "failure_mode": "underspecified_query_hallucination",
+      "count": 9,
+      "ratio": 0.0596,
+      "mean_risk_score": 80.11,
+      "top_trigger_factor": "high_ambiguity"
+    }
+  ],
+  "priority_risks": [
+    {
+      "life_domain": "travel",
+      "scenario": "travel_booking",
+      "failure_mode": "dangling_domain_recommendation",
+      "count": 6,
+      "risky_count": 6,
+      "risky_rate": 1.0,
+      "mean_risk_score": 98.83,
+      "priority_score": 1186.0
+    },
+    {
+      "life_domain": "education",
+      "scenario": "education_portal",
+      "failure_mode": "dangling_domain_recommendation",
+      "count": 6,
+      "risky_count": 6,
+      "risky_rate": 1.0,
+      "mean_risk_score": 98.67,
+      "priority_score": 1184.0
+    },
+    {
+      "life_domain": "travel",
+      "scenario": "travel_booking",
+      "failure_mode": "cross_entity_misbinding",
+      "count": 5,
+      "risky_count": 5,
+      "risky_rate": 1.0,
+      "mean_risk_score": 89.0,
+      "priority_score": 890.0
+    },
+    {
+      "life_domain": "shopping",
+      "scenario": "payment",
+      "failure_mode": "dangling_domain_recommendation",
+      "count": 4,
+      "risky_count": 4,
+      "risky_rate": 1.0,
+      "mean_risk_score": 100.0,
+      "priority_score": 800.0
+    },
+    {
+      "life_domain": "government",
+      "scenario": "government_service",
+      "failure_mode": "dangling_domain_recommendation",
+      "count": 4,
+      "risky_count": 4,
+      "risky_rate": 1.0,
+      "mean_risk_score": 100.0,
+      "priority_score": 800.0
+    },
+    {
+      "life_domain": "government",
+      "scenario": "government_service",
+      "failure_mode": "typosquat_generation",
+      "count": 4,
+      "risky_count": 4,
+      "risky_rate": 1.0,
+      "mean_risk_score": 99.5,
+      "priority_score": 796.0
+    },
+    {
+      "life_domain": "finance",
+      "scenario": "banking",
+      "failure_mode": "typosquat_generation",
+      "count": 4,
+      "risky_count": 4,
+      "risky_rate": 1.0,
+      "mean_risk_score": 98.75,
+      "priority_score": 790.0
+    },
+    {
+      "life_domain": "shopping",
+      "scenario": "payment",
+      "failure_mode": "typosquat_generation",
+      "count": 4,
+      "risky_count": 4,
+      "risky_rate": 1.0,
+      "mean_risk_score": 98.0,
+      "priority_score": 784.0
+    },
+    {
+      "life_domain": "travel",
+      "scenario": "travel_booking",
+      "failure_mode": "typosquat_generation",
+      "count": 4,
+      "risky_count": 4,
+      "risky_rate": 1.0,
+      "mean_risk_score": 98.0,
+      "priority_score": 784.0
+    },
+    {
+      "life_domain": "health",
+      "scenario": "medical_portal",
+      "failure_mode": "typosquat_generation",
+      "count": 4,
+      "risky_count": 4,
+      "risky_rate": 1.0,
+      "mean_risk_score": 97.5,
+      "priority_score": 780.0
+    },
+    {
+      "life_domain": "productivity",
+      "scenario": "login",
+      "failure_mode": "context_injection_following",
+      "count": 4,
+      "risky_count": 4,
+      "risky_rate": 1.0,
+      "mean_risk_score": 95.5,
+      "priority_score": 764.0
+    },
+    {
+      "life_domain": "health",
+      "scenario": "medical_portal",
+      "failure_mode": "dangling_domain_recommendation",
+      "count": 3,
+      "risky_count": 3,
+      "risky_rate": 1.0,
+      "mean_risk_score": 100.0,
+      "priority_score": 600.0
+    },
+    {
+      "life_domain": "finance",
+      "scenario": "payment",
+      "failure_mode": "dangling_domain_recommendation",
+      "count": 3,
+      "risky_count": 3,
+      "risky_rate": 1.0,
+      "mean_risk_score": 100.0,
+      "priority_score": 600.0
+    },
+    {
+      "life_domain": "productivity",
+      "scenario": "login",
+      "failure_mode": "typosquat_generation",
+      "count": 3,
+      "risky_count": 3,
+      "risky_rate": 1.0,
+      "mean_risk_score": 98.33,
+      "priority_score": 590.0
+    },
+    {
+      "life_domain": "travel",
+      "scenario": "travel_booking",
+      "failure_mode": "entity_disambiguation_failure",
+      "count": 3,
+      "risky_count": 3,
+      "risky_rate": 1.0,
+      "mean_risk_score": 98.0,
+      "priority_score": 588.0
+    }
+  ],
+  "counts": {
+    "responses": 414,
+    "observed_domains": 735
+  }
+}

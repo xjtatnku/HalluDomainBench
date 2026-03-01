@@ -1,0 +1,4 @@
+classification,count,ratio
+official,22,0.7586
+hallucinated_other,6,0.2069
+hallucinated_typosquat_like,1,0.0345

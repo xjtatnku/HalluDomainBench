@@ -1,0 +1,2 @@
+life_domain,domain_count,official_rate,hallucination_rate,risky_hallucination_rate,mean_risk_score
+shopping,141,0.3688,0.6312,0.382,51.23

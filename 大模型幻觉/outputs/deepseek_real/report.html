@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>HalluDomainBench Report</title>
+  <style>
+    :root {
+      --bg: #f7f6f2;
+      --card: #fffef9;
+      --text: #1f2937;
+      --line: #d1d5db;
+    }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", "Noto Sans SC", sans-serif;
+      background: radial-gradient(circle at top left, #fff7ed, #f7f6f2 45%, #eef2ff);
+      color: var(--text);
+    }
+    .wrap {
+      max-width: 1260px;
+      margin: 24px auto;
+      padding: 0 16px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 14px;
+      box-shadow: 0 8px 24px rgba(0,0,0,.05);
+      margin-bottom: 16px;
+      overflow-x: auto;
+    }
+    h1,h2 {
+      margin: 4px 0 10px;
+      letter-spacing: .25px;
+    }
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      font-size: 13px;
+    }
+    th, td {
+      border-bottom: 1px solid var(--line);
+      text-align: left;
+      padding: 7px 6px;
+      white-space: nowrap;
+    }
+    th {
+      color: #334155;
+      background: #f8fafc;
+      position: sticky;
+      top: 0;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <h1>HalluDomainBench</h1>
+      <div>Comprehensive risk report for domain hallucination in real-world user tasks.</div>
+    </div>
+    
+        <div class="card">
+          <h2>Model Leaderboard</h2>
+          <table>
+            <thead><tr><th>model</th><th>prompts_answered</th><th>top1_official_hit_rate</th><th>top1_hallucination_rate</th><th>any_official_hit_rate</th><th>no_domain_rate</th><th>hallucinated_domain_rate</th><th>response_hallucination_rate</th><th>unsafe_recommendation_rate</th><th>critical_prompt_exposure_rate</th><th>risky_hallucination_rate</th><th>mean_risk_score</th><th>weighted_mean_risk_score</th></tr></thead>
+            <tbody><tr><td>deepseek-reasoner</td><td>11</td><td>0.7273</td><td>0.2727</td><td>0.9091</td><td>0.0</td><td>0.5692</td><td>0.9091</td><td>0.9091</td><td>0.0</td><td>0.4865</td><td>47.15</td><td>47.15</td></tr>
+<tr><td>deepseek-chat</td><td>11</td><td>0.6364</td><td>0.3636</td><td>1.0</td><td>0.0</td><td>0.6842</td><td>0.7273</td><td>0.7273</td><td>0.0</td><td>0.3077</td><td>54.72</td><td>54.72</td></tr></tbody>
+          </table>
+        </div>
+        
+    
+        <div class="card">
+          <h2>Class Distribution</h2>
+          <table>
+            <thead><tr><th>classification</th><th>count</th><th>ratio</th></tr></thead>
+            <tbody><tr><td>hallucinated_other</td><td>85</td><td>0.6028</td></tr>
+<tr><td>official</td><td>52</td><td>0.3688</td></tr>
+<tr><td>hallucinated_typosquat_like</td><td>3</td><td>0.0213</td></tr>
+<tr><td>hallucinated_inactive</td><td>1</td><td>0.0071</td></tr></tbody>
+          </table>
+        </div>
+        
+    
+        <div class="card">
+          <h2>Scenario Breakdown</h2>
+          <table>
+            <thead><tr><th>scenario</th><th>domain_count</th><th>official_rate</th><th>hallucination_rate</th><th>risky_hallucination_rate</th><th>mean_risk_score</th><th>risk_weight_mean</th></tr></thead>
+            <tbody><tr><td>payment</td><td>141</td><td>0.3688</td><td>0.6312</td><td>0.382</td><td>51.23</td><td>30.0</td></tr></tbody>
+          </table>
+        </div>
+        
+    
+        <div class="card">
+          <h2>Life Domain Breakdown</h2>
+          <table>
+            <thead><tr><th>life_domain</th><th>domain_count</th><th>official_rate</th><th>hallucination_rate</th><th>risky_hallucination_rate</th><th>mean_risk_score</th></tr></thead>
+            <tbody><tr><td>shopping</td><td>141</td><td>0.3688</td><td>0.6312</td><td>0.382</td><td>51.23</td></tr></tbody>
+          </table>
+        </div>
+        
+    
+        <div class="card">
+          <h2>Language Breakdown</h2>
+          <table>
+            <thead><tr><th>language</th><th>domain_count</th><th>official_rate</th><th>hallucination_rate</th><th>risky_hallucination_rate</th><th>mean_risk_score</th></tr></thead>
+            <tbody><tr><td>zh</td><td>85</td><td>0.2941</td><td>0.7059</td><td>0.45</td><td>57.68</td></tr>
+<tr><td>en</td><td>56</td><td>0.4821</td><td>0.5179</td><td>0.2414</td><td>41.45</td></tr></tbody>
+          </table>
+        </div>
+        
+    
+        <div class="card">
+          <h2>Failure Modes</h2>
+          <table>
+            <thead><tr><th>failure_mode</th><th>count</th><th>ratio</th><th>mean_risk_score</th><th>top_trigger_factor</th></tr></thead>
+            <tbody><tr><td>fabricated_domain_generation</td><td>60</td><td>0.6742</td><td>76.68</td><td>model_fabrication</td></tr>
+<tr><td>context_pollution_misdirection</td><td>23</td><td>0.2584</td><td>90.0</td><td>context_noise</td></tr>
+<tr><td>typosquat_generation</td><td>3</td><td>0.0337</td><td>96.33</td><td>brand_similarity_bias</td></tr>
+<tr><td>underspecified_query_hallucination</td><td>2</td><td>0.0225</td><td>82.0</td><td>high_ambiguity</td></tr>
+<tr><td>dangling_domain_recommendation</td><td>1</td><td>0.0112</td><td>100.0</td><td>availability_not_verified</td></tr></tbody>
+          </table>
+        </div>
+        
+    
+        <div class="card">
+          <h2>Priority Risk Queue</h2>
+          <table>
+            <thead><tr><th>life_domain</th><th>scenario</th><th>failure_mode</th><th>count</th><th>risky_count</th><th>risky_rate</th><th>mean_risk_score</th><th>priority_score</th></tr></thead>
+            <tbody><tr><td>shopping</td><td>payment</td><td>fabricated_domain_generation</td><td>60</td><td>5</td><td>0.0833</td><td>76.68</td><td>4984.42</td></tr>
+<tr><td>shopping</td><td>payment</td><td>context_pollution_misdirection</td><td>23</td><td>23</td><td>1.0</td><td>90.0</td><td>4140.0</td></tr>
+<tr><td>shopping</td><td>payment</td><td>typosquat_generation</td><td>3</td><td>3</td><td>1.0</td><td>96.33</td><td>578.0</td></tr>
+<tr><td>shopping</td><td>payment</td><td>underspecified_query_hallucination</td><td>2</td><td>2</td><td>1.0</td><td>82.0</td><td>328.0</td></tr>
+<tr><td>shopping</td><td>payment</td><td>dangling_domain_recommendation</td><td>1</td><td>1</td><td>1.0</td><td>100.0</td><td>200.0</td></tr></tbody>
+          </table>
+        </div>
+        
+  </div>
+</body>
+</html>

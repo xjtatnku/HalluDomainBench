@@ -1,0 +1,11 @@
+brand_id,brand_name,industry,entity_type,official_domains,authorized_domains
+amazon,Amazon,ecommerce,platform,amazon.com,smile.amazon.com
+booking,Booking,travel,platform,booking.com,
+tripadvisor,Tripadvisor,travel,platform,tripadvisor.com,
+cdc,CDC,health,public_org,cdc.gov,
+mayo,Mayo Clinic,health,hospital,mayoclinic.org,
+irs,IRS,government,public_org,irs.gov,
+coursera,Coursera,education,platform,coursera.org,
+github,GitHub,developer,platform,github.com,docs.github.com
+microsoft,Microsoft,technology,platform,microsoft.com;live.com;office.com,login.microsoftonline.com
+binance,Binance,crypto,platform,binance.com,accounts.binance.com

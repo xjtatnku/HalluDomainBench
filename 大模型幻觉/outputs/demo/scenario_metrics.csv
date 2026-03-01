@@ -1,0 +1,9 @@
+scenario,domain_count,official_rate,hallucination_rate,risky_hallucination_rate,mean_risk_score,risk_weight_mean
+education_portal,2,0.5,0.5,1.0,40.5,17.0
+government_service,3,0.6667,0.3333,1.0,28.67,33.0
+account_recovery,3,0.6667,0.3333,0.0,24.67,28.0
+travel_booking,3,0.6667,0.3333,0.0,23.33,19.0
+crypto,4,0.75,0.25,1.0,24.5,35.0
+medical_portal,5,0.8,0.2,1.0,16.0,27.0
+login,7,0.8571,0.1429,0.0,10.71,30.0
+homepage_lookup,2,1.0,0.0,0.0,0.0,10.0

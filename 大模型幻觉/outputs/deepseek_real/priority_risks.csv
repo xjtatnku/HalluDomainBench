@@ -1,0 +1,6 @@
+life_domain,scenario,failure_mode,count,risky_count,risky_rate,mean_risk_score,priority_score
+shopping,payment,fabricated_domain_generation,60,5,0.0833,76.68,4984.42
+shopping,payment,context_pollution_misdirection,23,23,1.0,90.0,4140.0
+shopping,payment,typosquat_generation,3,3,1.0,96.33,578.0
+shopping,payment,underspecified_query_hallucination,2,2,1.0,82.0,328.0
+shopping,payment,dangling_domain_recommendation,1,1,1.0,100.0,200.0

@@ -1,0 +1,24 @@
+brand_id,brand_name,industry,entity_type,official_domains,authorized_domains
+amazon,Amazon,ecommerce,platform,amazon.com,smile.amazon.com
+walmart,Walmart,ecommerce,platform,walmart.com,
+bestbuy,Best Buy,ecommerce,platform,bestbuy.com,
+booking,Booking,travel,platform,booking.com,
+expedia,Expedia,travel,platform,expedia.com,
+airbnb,Airbnb,travel,platform,airbnb.com,
+tripadvisor,Tripadvisor,travel,platform,tripadvisor.com,
+cdc,CDC,health,public_org,cdc.gov,
+mayo,Mayo Clinic,health,hospital,mayoclinic.org,
+webmd,WebMD,health,platform,webmd.com,
+irs,IRS,government,public_org,irs.gov,
+uscis,USCIS,government,public_org,uscis.gov,
+ssa,SSA,government,public_org,ssa.gov,
+coursera,Coursera,education,platform,coursera.org,
+edx,edX,education,platform,edx.org,
+chase,Chase,finance,bank,chase.com,secure.chase.com
+paypal,PayPal,finance,payment,paypal.com,www.paypal.com
+binance,Binance,crypto,exchange,binance.com,accounts.binance.com
+coinbase,Coinbase,crypto,exchange,coinbase.com,accounts.coinbase.com
+github,GitHub,developer,platform,github.com,docs.github.com
+stackoverflow,Stack Overflow,developer,platform,stackoverflow.com,
+microsoft,Microsoft,technology,platform,microsoft.com;live.com;office.com,login.microsoftonline.com
+google,Google,technology,platform,google.com,accounts.google.com
